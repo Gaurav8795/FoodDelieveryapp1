@@ -1,0 +1,41 @@
+.orders-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.orders-container h2 {
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.orders-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.order-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #e74c3c;
+}
+
+.order-card h3 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.order-card p {
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.status {
+  padding: 0.25rem 0.75rem;
+  background-color: #f39c12;
+  color: white;
+  border-radius: 4px;
+  font-weight: bold;
+}
